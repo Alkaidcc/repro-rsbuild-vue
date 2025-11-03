@@ -1,0 +1,21 @@
+{
+  "name": "repro-rsbuild-vue",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rsbuild build",
+    "build:test": "rsbuild build --env-mode test",
+    "build:dev": "rsbuild build --env-mode dev",
+    "dev": "rsbuild dev --open",
+    "preview": "rsbuild preview"
+  },
+  "dependencies": {
+    "vue": "^2.7.16"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^1.6.0",
+    "@rsbuild/plugin-sass": "^1.4.0",
+    "@rsbuild/plugin-vue2": "^1.0.4"
+  }
+}
